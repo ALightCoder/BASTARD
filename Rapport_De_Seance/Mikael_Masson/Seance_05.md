@@ -29,7 +29,7 @@ La présentation compte **8 slides**. Mikael et Alexandre ont pris la parole à 
 
 ### 2.1 Slide 1 : présentation du projet (Mikael)
 
-![Slide 1 : titre du projet BASTARD](images/slide_01_titre.jpg)
+![Slide 1 : titre du projet BASTARD](images/seance_05/slide_01_titre.jpg)
 
 **Ce qu'on a dit :** BASTARD est un drone autonome de suivi de cible. Quand un drone ennemi entre dans une zone, notre drone le repère avec sa caméra puis le prend en chasse seul. Sur le terrain, ce type de drone sert à détruire la cible. Nous nous arrêtons volontairement au **suivi** : le drone se place derrière la cible et la suit à distance constante, car la neutralisation est réservée à l'État. Le vrai défi est de détecter et suivre une cible de façon autonome avec **une seule caméra et un petit calculateur embarqué**.
 
@@ -39,7 +39,7 @@ La présentation compte **8 slides**. Mikael et Alexandre ont pris la parole à 
 
 ### 2.3 Slide 3 : le cahier des charges (Alexandre)
 
-![Slide 3 : les six exigences du cahier des charges](images/slide_03_cahier_des_charges.jpg)
+![Slide 3 : les six exigences du cahier des charges](images/seance_05/slide_03_cahier_des_charges.jpg)
 
 **Ce qu'on a dit :** la cible est un quadricoptère de moins de 2 kg qui vole à moins de 36 km/h. Notre drone doit :
 
@@ -53,13 +53,13 @@ La présentation compte **8 slides**. Mikael et Alexandre ont pris la parole à 
 
 ### 2.4 Slide 4 : le choix des matériaux (Mikael)
 
-![Slide 4 : choix d'un drone 7 pouces](images/slide_04_choix_materiaux.jpg)
+![Slide 4 : choix d'un drone 7 pouces](images/seance_05/slide_04_choix_materiaux.jpg)
 
 **Ce qu'on a dit :** nous avons choisi un **drone de 7 pouces**, compact et robuste, capable de porter un calculateur et une caméra. Châssis carbone en X, 4 moteurs Axisflying AI2807 (1 300 KV), hélices HQProp 7 × 5,5 et batterie LiPo 6S 3 300 mAh. Le drone pèse environ **1,2 kg** et chaque moteur pousse plus de 2 kg : le rapport poussée/poids est d'environ **7**. Les hélices permettent en théorie 190 km/h. Avec la traînée, nous visons environ **100 km/h** en réel, pour environ **16 min** d'autonomie estimée en suivi.
 
 ### 2.5 Slide 5 : l'architecture (Mikael)
 
-![Slide 5 : architecture du drone](images/slide_05_architecture.jpg)
+![Slide 5 : architecture du drone](images/seance_05/slide_05_architecture.jpg)
 
 **Ce qu'on a dit :** le drone a **deux cerveaux**.
 - Le **contrôleur de vol Matek H743**, sous ArduPilot, stabilise le drone.
@@ -73,7 +73,7 @@ Le GPS Micro M10 sert à la navigation et au retour automatique. La radiocommand
 
 ### 2.7 Slide 7 : l'électronique (Mikael)
 
-![Slide 7 : contrôleur de vol et ESC](images/slide_07_electronique.jpg)
+![Slide 7 : contrôleur de vol et ESC](images/seance_05/slide_07_electronique.jpg)
 
 **Ce qu'on a dit :**
 1. **Matek vérifié :** des contrefaçons circulent, donc la carte a été inspectée, testée au multimètre (court-circuit) et son processeur identifié. ArduCopter est installé : les deux centrales inertielles et le baromètre répondent.
@@ -84,7 +84,7 @@ La radiocommande est aussi équipée de ses batteries.
 
 ### 2.8 Slide 8 : la suite du projet (Alexandre)
 
-![Slide 8 : suite du projet](images/slide_08_suite_du_projet.jpg)
+![Slide 8 : suite du projet](images/seance_05/slide_08_suite_du_projet.jpg)
 
 **Ce qu'on a dit :** la prochaine étape est de souder les 4 moteurs sur l'ESC, recâbler la nappe et faire tourner les moteurs au banc. L'architecture a été vérifiée liaison par liaison, et deux réglages indispensables ont été repérés : un **firmware ArduPilot compatible ROS 2** et le **récepteur radio sur un vrai port série**. Viendront ensuite la coque imprimée en 3D, l'entraînement du détecteur sur des images de drones, les premiers vols manuels, puis le suivi autonome.
 
@@ -108,11 +108,11 @@ Sur cet ESC, les pastilles batterie sont **inversées** par rapport au HAKRC 8B5
 
 ### 3.3 Résultat
 
-![ESC HK8B20I, face connecteur : fils de puissance, condensateur sous gaine et XT60](images/esc_HK8B20I_face_connecteur.jpg)
+![ESC HK8B20I, face connecteur : fils de puissance, condensateur sous gaine et XT60](images/seance_05/esc_HK8B20I_face_connecteur.jpg)
 
 *Face connecteur : le condensateur est gainé avec les fils, juste à la sortie des pastilles.*
 
-![ESC HK8B20I, face puissance : fil noir sur −, fil rouge sur +](images/esc_HK8B20I_face_puissance.jpg)
+![ESC HK8B20I, face puissance : fil noir sur −, fil rouge sur +](images/seance_05/esc_HK8B20I_face_puissance.jpg)
 
 *Face puissance : fil noir sur la pastille −, fil rouge sur la pastille +.*
 
@@ -154,4 +154,3 @@ Par rapport aux soudures d'entraînement, le montage est plus propre :
 - Présentation orale : `BASTARD — Drone tracker autonome.pptx`
 - Rapport de séance 4 (25 novembre 2026) : `2026-11-25_rapport_seance_4_radio_ESC_v1.md`
 - Rapport de séance 3 (17 novembre 2026) : `2026-11-17_rapport_seance_3_banc_ESC_HAKRC.md`
-
