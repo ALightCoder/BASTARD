@@ -3,7 +3,6 @@
 **Projet :** BASTARD (drone intercepteur anti-UAS)
 **Sujet :** présentation orale du projet, puis soudure propre de l'ESC HK8B20I
 **Auteur :** Mikael Masson
-**Binôme :** Mikael Masson, Alexandre Le Toullec-Castany
 
 ---
 
