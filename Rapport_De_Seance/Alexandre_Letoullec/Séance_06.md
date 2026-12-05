@@ -1,6 +1,7 @@
 # Drone suiveur de cible — Rapport de séance 06 : réplique exacte du châssis (partie 2/2) et début de la monocoque
 
 **Projet ROB Drone** · ROB3, Polytech Nice Sophia · Séance 06 · durée : 4 h
+
 Séance de l'après-midi du 4 décembre 2026
 
 ![Monocoque V1 montée sur le châssis](images/seance_05/monocoque_v1_rendu.png)
