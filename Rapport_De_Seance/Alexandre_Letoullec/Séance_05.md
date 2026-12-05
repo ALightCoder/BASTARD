@@ -1,6 +1,7 @@
-# Drone suiveur de cible — Rapport de séance 04 : réplique du châssis sur Fusion 360 
+# Drone suiveur de cible — Rapport de séance 05 : réplique du châssis sur Fusion 360 
 
-**Projet ROB Drone** · ROB3, Polytech Nice Sophia · Séance 04 · durée : 4 h
+**Projet ROB Drone** · ROB3, Polytech Nice Sophia · Séance 05 · durée : 4 h
+
 Séance de la matinée du 4 décembre 2026 
 
 ![Première version du châssis Mark4 V2 7″ modélisé](images/seance_04/version1_apercu.png)
