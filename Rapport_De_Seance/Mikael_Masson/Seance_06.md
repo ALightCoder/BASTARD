@@ -1,6 +1,6 @@
 # Rapport de séance 6 : 4 décembre 2026
 
-**Projet :** BASTARD (drone intercepteur anti-UAS) \n
+**Projet :** BASTARD (drone intercepteur anti-UAS)
 **Sujet :** détection de drone par YOLO pour la carte IA RDK X5, et montage des moteurs sur le châssis
 **Auteur :** Mikael Masson
 
