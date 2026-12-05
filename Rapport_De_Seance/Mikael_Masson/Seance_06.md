@@ -140,7 +140,7 @@ Les boîtes tombent bien sur les drones. Le modèle travaille en 416 px : **un d
 
 ## 6. Reste à faire
 
-- [ ] Souder les 4 moteurs AI2807 à l'ESC HAKRC 8B50A
+- [ ] Souder les 4 moteurs AI2807 à l'ESC HK8B20I
 - [ ] Installer et câbler le contrôleur de vol Matek H743-SLIM-V4
 - [ ] Faire les premiers tests (sens de rotation des moteurs, configuration du contrôleur de vol)
 - [ ] Entraîner notre propre modèle YOLO11s sur `jeu_bastard`, puis le tester sur Mac avec `--modele drone.onnx`
