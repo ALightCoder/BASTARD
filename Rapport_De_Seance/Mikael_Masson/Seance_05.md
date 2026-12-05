@@ -13,7 +13,7 @@
 
 ## 2. L'oral de présentation
 
-La présentation compte **8 slides**. Alexandre et moi ont pris la parole à tour de rôle. Chaque partie ci-dessous résume la slide et ce qui a été dit à l'oral.
+La présentation compte **8 slides**. Alexandre et moi avons pris la parole à tour de rôle. Chaque partie ci-dessous résume la slide et ce qui a été dit à l'oral.
 
 | N° | Slide | Orateur |
 |---|---|---|
