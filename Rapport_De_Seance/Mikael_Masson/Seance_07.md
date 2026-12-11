@@ -142,6 +142,10 @@ Corrections apportées au streaming :
 /Applications/VLC.app/Contents/MacOS/VLC --network-caching=50 --no-audio http://172.20.10.2:8080/stream
 ```
 
+![Image capturée par le RDK X5 et sa caméra IMX219 : drone détecté en temps réel avec un score de 0,48](images/seance_07/detection_drone_temps_reel.jpg)
+
+*Image capturée par le RDK X5 avec sa caméra IMX219, puis annotée en direct par le modèle YOLO26 : le drone est détecté avec un score de 0,48.*
+
 ## 7. Liaison sans fil (point d'accès iPhone)
 
 ![RDK X5 alimenté, avec la liaison USB-C](images/seance_07/rdk_x5_alimentation_usb.jpg)
