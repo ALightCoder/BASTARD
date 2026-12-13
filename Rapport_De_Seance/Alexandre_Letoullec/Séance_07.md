@@ -1,6 +1,6 @@
-# Drone suiveur de cible — Rapport de séance 08 : monocoque « drone de vitesse », mesures du châssis et capot amovible
+# Drone suiveur de cible — Rapport de séance 07 : monocoque « drone de vitesse », mesures du châssis et capot amovible
 
-**Projet ROB Drone** · ROB3, Polytech Nice Sophia · Séance 08 · Séance du 11 décembre 2026 · durée : 4 h
+**Projet ROB Drone** · ROB3, Polytech Nice Sophia · Séance 07 · Séance du 11 décembre 2026 · durée : 4 h
 
 ![Monocoque V3 : capot amovible, ailerons et 4 vis](images/seance_08/monocoque_v3_rendu.jpg)
 
